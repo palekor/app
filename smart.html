@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Proyecto Smart — Enfoque · Hacer · Capturar</title>
-<meta name="description" content="App del estudiante para Proyecto Smart: mapa en dos partes, enfoque con pomodoro, hábitos con calendario mensual y captura rápida.">
+<title>Proyecto SMART — 90 días de desarrollo mental</title>
+<meta name="description" content="Proyecto SMART: 12 semanas, enfoque, hábitos, laboratorio cognitivo de 30 prácticas y biblioteca de 20 libros.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&display=swap" rel="stylesheet">
@@ -545,6 +545,25 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
   .ob-noise,.route-cell.today{ animation:none; }
   .mission-hero{ animation:fadeOnly 150ms ease forwards; }
 }
+  /* SMART v4 · visual refinement, preserving the original custom accent. */
+  :root{--bg:#101321;--surface:#1b2033;--surface-2:#252d43;--text:#f4f6ff;--muted:#adb8d0;--line:rgba(184,197,231,.15);--radius:18px;--chunky:0 12px 28px -20px #000a;}
+  body{background-image:radial-gradient(800px 460px at 25% -10%,rgba(139,92,255,.20),transparent 70%),radial-gradient(650px 430px at 100% 10%,rgba(40,224,200,.08),transparent 70%);}
+  .blob{opacity:.16}.blob-b{opacity:.09}.blob-c{opacity:.10}
+  .app{max-width:760px;padding-bottom:105px}.bottomnav{max-width:760px;background:rgba(20,25,40,.95);padding-inline:8px}
+  .topbar{padding:22px 20px 10px}.brand-mark{width:46px;height:46px;border-radius:14px}.brand-name{font-size:18px}.brand-sub{color:#a8bbff}
+  .section-title{font-size:29px}.section-sub{font-size:14px}.navbtn{min-width:0;gap:3px}.navbtn .ic{padding:4px 8px}.navbtn .lb{font-size:10px;white-space:nowrap}
+  .sheet{max-width:620px;max-height:90dvh}.segmented button{font-size:12px;line-height:1.25;min-height:46px;padding:8px 5px}.node-card{box-shadow:none}.node[data-status="available"] .node-card{border-color:var(--accent)}
+  .route-row{grid-template-columns:44px repeat(var(--cells,4),minmax(0,1fr)) 20px;gap:4px}.route-grid{margin-top:6px}.route-cell{height:12px;border-radius:4px}
+  .route-row{cursor:pointer}.route-row.locked{cursor:default}.lab-hero{border:1px solid #38526b;background:linear-gradient(135deg,#223d4b,#1b233a 72%);border-radius:20px;padding:19px;margin:4px 0 14px}.lab-eyebrow{font-size:10.5px;color:#6ee7d5;font-weight:900;letter-spacing:.11em;margin-bottom:6px}.lab-hero h2{font-size:30px;line-height:1.1;margin-bottom:8px}.lab-hero p{color:#d0ddea;font-size:13.5px;line-height:1.55}.lab-progress{display:flex;align-items:flex-end;justify-content:space-between;margin:17px 0 8px}.lab-progress strong{font:700 28px 'Fredoka',sans-serif}.lab-progress strong small{font:700 12px 'Nunito',sans-serif;color:#b6c8db;margin-left:3px}.lab-progress>span{font-size:13px;font-weight:900;color:#6ee7d5}.lab-hero .btn{margin-top:14px}.lab-lock{margin-top:12px!important}.lab-overview{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:12px;margin-bottom:12px}.lab-overview>summary{display:flex;justify-content:space-between;gap:6px;cursor:pointer;font-size:14px;padding:3px;list-style:none}.lab-overview>summary span{color:var(--muted);font-size:11px}.lab-skills{display:grid;gap:6px;margin-top:10px}.lab-skill{border:1px solid var(--line);background:var(--surface-2);border-radius:13px;overflow:hidden}.lab-skill summary{display:flex;align-items:center;gap:10px;padding:10px;list-style:none;cursor:pointer}.lab-skill summary::-webkit-details-marker,.lab-overview summary::-webkit-details-marker{display:none}.lab-icon{font-size:23px}.lab-skill summary b{display:block;font-size:13px}.lab-skill summary small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.lab-step-count{margin-left:auto;font-size:11px;color:#6ee7d5;font-weight:900}.lab-skill-inner{padding:0 12px 12px;border-top:1px solid var(--line)}.lab-scale{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:10px 0}.lab-scale>div{background:var(--surface);border-radius:8px;text-align:center;padding:6px 2px}.lab-scale small{display:block;font-size:9px;color:var(--muted)}.lab-scale b{display:block;font-size:21px}.lab-skill-inner>small,.lab-footnote{font-size:11px;color:var(--muted);line-height:1.5}.lab-skill-inner p{font-size:12px;line-height:1.5;margin-top:6px}.lab-footnote{margin:8px 1px 18px}.lab-instruction{background:var(--surface-2);border:1px solid var(--line);padding:14px;border-radius:13px;margin:0 0 12px;font-size:14px;line-height:1.55}.lab-instruction b{display:block;color:#a8eadf;margin-bottom:5px}.lab-instruction small{font-size:12px;color:var(--muted);display:block;margin-top:6px}.lab-instruction ol{padding-left:22px;margin:5px 0}.lab-instruction li+li{margin-top:7px}.lab-clock{display:flex;align-items:center;gap:8px;margin:12px 0 18px;flex-wrap:wrap}.lab-clock>span{font-family:'Fredoka',sans-serif;font-size:25px;flex:1;font-variant-numeric:tabular-nums}.lab-form-error{color:#ffb1d2;font-size:12px;line-height:1.4;margin-top:8px}.session-row[data-status="locked"]{opacity:.55;cursor:not-allowed}
+  .library-hero{background:linear-gradient(145deg,#313154,#1b2033 65%);padding:18px;border:1px solid var(--line);border-radius:20px;margin-bottom:16px}.library-hero h1{font-size:30px;line-height:1.15;margin:3px 0 7px}.library-hero>p{color:var(--muted);font-size:13.5px;line-height:1.5}.library-progress{display:grid;grid-template-columns:1fr 1fr 1.7fr;align-items:center;gap:10px;margin-top:18px}.library-progress strong{display:block;font:700 26px 'Fredoka',sans-serif}.library-progress strong small{font-size:13px;color:var(--muted)}.library-progress span,.library-progress small{display:block;font-size:11px;color:var(--muted);margin-top:3px}.lib-progress-meter small{font-size:10px}.library-tools{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:9px}.library-tools .search-wrap{grid-column:1/-1;display:flex;gap:8px;background:var(--surface);align-items:center;border:1px solid var(--line);border-radius:12px;padding:0 12px}.library-tools input,.library-tools select{font:700 14px 'Nunito',sans-serif;min-width:0;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:11px;min-height:44px;padding:8px 10px;width:100%}.library-tools input{border:none;background:transparent;outline:none}.library-tools input:focus-visible,.library-tools select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.search-wrap:focus-within{border-color:var(--accent)}.library-results{font-size:12px;color:var(--muted);margin:10px 0 12px}.book-list{display:grid;grid-template-columns:1fr;gap:12px}.book-card{border:1px solid var(--line);border-top:3px solid var(--book-color);border-radius:16px;background:var(--surface);padding:16px;display:flex;flex-direction:column;gap:4px}.book-top{display:flex;justify-content:space-between;gap:7px;align-items:center;font-size:10px;font-weight:900;letter-spacing:.02em;margin-bottom:5px}.book-category{color:var(--book-color)}.book-status{padding:4px 7px;border-radius:7px;background:var(--surface-2);color:var(--muted);white-space:nowrap}.book-status.reading{color:#fbd38d}.book-status.read{color:#6ee7b7}.book-card h3{font-size:20px;line-height:1.15}.book-es{font-size:13px;color:var(--muted)}.book-author{font-size:12px;color:#d5ddf2;line-height:1.4}.book-ideas{background:var(--surface-2);padding:12px;border-radius:10px;margin-top:10px;font-size:12.5px;line-height:1.5;flex:1}.book-ideas b{font-size:12px;color:var(--book-color)}.book-ideas ol{padding-left:19px;margin:6px 0 0}.book-ideas li+li{margin-top:7px}.book-action{display:flex;justify-content:space-between;align-items:center;background:none;border:none;color:var(--text);font-size:13px;font-weight:900;padding:11px 2px 1px;text-align:left;min-height:42px}.book-action span{color:var(--book-color);font-size:18px}.library-empty{background:var(--surface);padding:20px;border-radius:14px;color:var(--muted);font-size:14px}.library-note{font-size:12px;line-height:1.4;color:var(--muted);margin:14px 0 4px}.profile-lab-link{margin:8px 0 4px;display:flex;gap:8px;flex-wrap:wrap}.profile-lab-link button{flex:1;min-width:100px}
+  @media(min-width:620px){.view{padding-inline:25px}.book-list{grid-template-columns:repeat(2,minmax(0,1fr))}.lab-skills{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.lab-overview{padding:16px}.segmented button{font-size:14px}.topbar{padding-inline:25px}.navbtn .lb{font-size:12px}.route-cell{height:13px}.library-tools{grid-template-columns:2fr 1fr 1fr}.library-tools .search-wrap{grid-column:auto}}
+  @media(max-width:365px){.view{padding-inline:13px}.topbar{padding-inline:13px}.navbtn .lb{font-size:9px}.navbtn .ic{font-size:17px;padding:4px 6px}.segmented button{font-size:10.5px}.lab-clock .btn{padding:8px 10px}.book-card{padding:13px}}
+  button:focus-visible,summary:focus-visible{outline:2px solid #6ee7d5;outline-offset:3px}
+  @media(prefers-reduced-motion:reduce){.card,.view.active,.node,.progress-fill,.blob{animation:none!important;opacity:1!important;transition:none!important}}
+  .sheet:not(.open){visibility:hidden;pointer-events:none}.sheet.open{visibility:visible}
+  .blobfield{opacity:.35}.library-progress strong small{display:inline;margin:0 0 0 2px}
+  .mission-route{border-top:1px solid var(--line);margin-top:12px;padding-top:9px}.mission-route summary{list-style:none;display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:800;cursor:pointer;color:var(--muted);padding:6px 0}.mission-route summary::-webkit-details-marker{display:none}.mission-route[open] summary{margin-bottom:8px}.mission-route summary span{color:var(--text)}
+
 </style>
 </head>
 <body>
@@ -577,12 +596,14 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
     <div class="hint-slot" data-tab="mapa"></div>
     <div class="progress-wrap">
       <div class="progress-track"><div class="progress-fill" id="mapProgressFill" style="width:0%"></div></div>
-      <div class="progress-label" id="mapProgressLabel">0/8 semanas</div>
+      <div class="progress-label" id="mapProgressLabel">0/12 semanas</div>
     </div>
     <div class="segmented" id="mapaSegment">
-      <button data-part="1" class="active">Parte 1 · Semanas 1–4</button>
-      <button data-part="2">Parte 2 · Semanas 5–8</button>
+      <button data-part="1" class="active">Mes 1<br>Sem. 1–4</button>
+      <button data-part="2">Mes 2<br>Sem. 5–8</button>
+      <button data-part="3">Mes 3<br>Sem. 9–12</button>
     </div>
+    <div id="labPanel" hidden></div>
     <div class="node-list" id="nodeList"></div>
   </main>
 
@@ -688,6 +709,13 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
     <div id="captureList"></div>
   </main>
 
+  <!-- ============ VIEW: BIBLIOTECA ============ -->
+  <main class="view" id="view-biblioteca">
+    <section class="library-hero"><div class="lab-eyebrow">BIBLIOTECA SMART</div><h1>20 libros para crecer</h1><p>Elige una lectura, rescata dos ideas y convierte al menos una en una acción. Lee a tu ritmo.</p><div class="library-progress" id="libraryProgress"></div></section>
+    <div class="library-tools"><label class="search-wrap"><span aria-hidden="true">⌕</span><input type="search" id="librarySearch" aria-label="Buscar título, autor o concepto" placeholder="Buscar libro o autor…"></label><select id="libraryCategory" aria-label="Tema"><option value="">Todos los temas</option><option>Hábitos</option><option>Aprendizaje</option><option>Mentalidad</option><option>Pensamiento</option><option>Creatividad</option><option>Relaciones</option><option>Finanzas</option></select><select id="libraryFilter" aria-label="Estado de lectura"><option value="all">Todos los estados</option><option value="unread">Pendientes</option><option value="reading">En lectura</option><option value="read">Leídos</option></select></div>
+    <div class="library-results" id="libraryResults" aria-live="polite"></div><div class="book-list" id="bookList"></div>
+    <p class="library-note">Recomendaciones editoriales de SMART. Los títulos originales se incluyen para facilitar la búsqueda de ediciones en inglés o español; algunas traducciones pueden variar según el país. Las ideas son síntesis, no citas textuales.</p>
+  </main>
   <!-- ============ VIEW: PERFIL ============ -->
   <main class="view" id="view-perfil">
     <div class="section-title">Perfil</div>
@@ -704,11 +732,11 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
     <div class="card">
       <div class="row-between" style="margin-bottom:10px;">
         <span style="font-size:13px;color:var(--muted);">Semanas completadas</span>
-        <span style="font-family:'Fredoka',sans-serif;font-size:18px;font-weight:600;" id="profileWeeks">0/8</span>
+        <span style="font-family:'Fredoka',sans-serif;font-size:18px;font-weight:600;" id="profileWeeks">0/12</span>
       </div>
       <div class="row-between" style="margin-bottom:10px;">
         <span style="font-size:13px;color:var(--muted);">Partes completadas</span>
-        <span style="font-family:'Fredoka',sans-serif;font-size:18px;font-weight:600;" id="profileParts">0/2</span>
+        <span style="font-family:'Fredoka',sans-serif;font-size:18px;font-weight:600;" id="profileParts">0/3</span>
       </div>
       <div class="row-between" style="margin-bottom:10px;">
         <span style="font-size:13px;color:var(--muted);">Hábitos activos</span>
@@ -724,6 +752,7 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
       </div>
     </div>
 
+    <div class="card" id="profileLabCard"><div class="row-between"><b>Laboratorio y lecturas</b></div><p id="profileLabStats" class="section-sub" style="margin:8px 0"></p><div class="profile-lab-link"><button class="btn btn-ghost btn-sm" id="profileLabOpen">Ver laboratorio</button><button class="btn btn-ghost btn-sm" id="profileBooksOpen">Ver biblioteca</button></div></div>
     <div class="card" id="skillsCard">
       <div class="row-between" style="margin-bottom:4px;">
         <span style="font-weight:700;font-size:14.5px;">🌱 Lo que ya puedes hacer</span>
@@ -772,6 +801,7 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
     <button class="navbtn" data-tab="enfoque"><span class="ic">🎯</span><span class="lb">Enfoque</span></button>
     <button class="navbtn" data-tab="hacer"><span class="ic">✅</span><span class="lb">Hacer</span></button>
     <button class="navbtn" data-tab="capturar"><span class="ic">💡</span><span class="lb">Capturar</span></button>
+    <button class="navbtn" data-tab="biblioteca"><span class="ic">📚</span><span class="lb">Libros</span></button>
     <button class="navbtn" data-tab="perfil"><span class="ic">👤</span><span class="lb">Perfil</span></button>
   </nav>
 
@@ -965,6 +995,9 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
   <button class="btn btn-primary btn-block" id="btnSaveCategory">Crear categoría</button>
 </div>
 
+<!-- ============ SHEETS: LABORATORIO + LIBROS ============ -->
+<div class="sheet" id="sheetLab"><button class="sheet-close" data-close aria-label="Cerrar práctica">×</button><div class="sheet-handle"></div><div id="labSheetBody"></div></div>
+<div class="sheet" id="sheetBook"><button class="sheet-close" data-close aria-label="Cerrar libro">×</button><div class="sheet-handle"></div><div id="bookSheetBody"></div></div>
 <!-- ============ SHEET: PERSONALIZE ============ -->
 <div class="sheet" id="sheetPersonalize">
   <button class="sheet-close" data-close>×</button>
@@ -1037,6 +1070,8 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
      de esa sesión (mismo carpeta que smart.html); null = todavía
      no está construida.
   ===================================================== */
+  var LAB = [{"id":"lab01","day":1,"week":9,"skill":"memoria","name":"Memoria de alto rendimiento","tech":"Método de loci","icon":"🧠","metric":"palabras / 10","max":10,"test":"Después de estudiar 10 palabras durante dos minutos, recuerda sin mirar; cuenta los aciertos tras 10 minutos. Usa listas distintas de dificultad similar.","note":"Anota también cuántas recuerdas al día siguiente.","title":"Tu primer palacio","exercise":"Traza cinco lugares familiares y coloca dos palabras en cada uno mediante imágenes memorables.","stage":"Explorar","minutes":15},{"id":"lab02","day":2,"week":9,"skill":"enfoque","name":"Concentración sostenida","tech":"Meditación focalizada","icon":"🎯","metric":"minutos / 10","max":10,"test":"Durante una tarea silenciosa de 10 minutos, cronometra el primer periodo continuo de atención antes de una distracción detectada. No te castigues por distraerte.","note":"Anota qué distracciones aparecieron y cómo volviste.","title":"Volver al presente","exercise":"Practica tres minutos de atención a una respiración natural; detecta las distracciones y vuelve con calma.","stage":"Explorar","minutes":15},{"id":"lab03","day":3,"week":9,"skill":"visual","name":"Visualización mental","tech":"Reconstrucción de imágenes","icon":"🖼️","metric":"detalles / 10","max":10,"test":"Observa una imagen nueva con 10 detalles verificables durante 30 segundos. Ciérrala, reconstruye mentalmente y enumera los detalles. Comprueba los aciertos.","note":"Usa imágenes de complejidad similar; registra detalles incorrectos también.","title":"Fotografía mental","exercise":"Observa una imagen, cierra los ojos y reconstruye formas, colores y posiciones.","stage":"Explorar","minutes":15},{"id":"lab04","day":4,"week":9,"skill":"motor","name":"Control motor","tech":"Retroalimentación y práctica","icon":"✍️","metric":"aciertos / 10","max":10,"test":"En papel dibuja 10 círculos de 1 cm. En 30 segundos, marca un punto dentro de cada círculo con la mano no dominante. Cuenta puntos correctos.","note":"Mantén el mismo tamaño, tiempo y mano en cada prueba; trabaja sentado.","title":"Precisión sin prisa","exercise":"Dibuja espirales y líneas con la mano no dominante; observa la velocidad y la precisión.","stage":"Explorar","minutes":15},{"id":"lab05","day":5,"week":9,"skill":"tacto","name":"Percepción táctil","tech":"Discriminación sensorial","icon":"🤲","metric":"aciertos / 10","max":10,"test":"Una persona te entrega de uno en uno 10 objetos cotidianos seguros en orden aleatorio. Sentado y con los ojos cerrados, identifica cada objeto por tacto; cuenta los aciertos.","note":"Usa los mismos tipos de objetos, cambia el orden y evita objetos calientes, afilados o frágiles.","title":"Mapas del tacto","exercise":"Compara texturas y contornos de objetos cotidianos; describe antes de identificar.","stage":"Explorar","minutes":15},{"id":"lab06","day":6,"week":9,"skill":"cuerpo","name":"Percepción corporal","tech":"Interocepción","icon":"🌿","metric":"claridad percibida / 10","max":10,"test":"Sentado, observa durante dos minutos respiración, postura y sensaciones corporales. Puntúa tu claridad percibida del 0 al 10; no es una medición médica.","note":"Registra sensaciones sin atribuirles un diagnóstico ni forzar la respiración.","title":"Escucha tu cuerpo","exercise":"Haz un recorrido mental por pies, manos, hombros y respiración sin intentar cambiar sensaciones.","stage":"Explorar","minutes":15},{"id":"lab07","day":7,"week":9,"skill":"emocion","name":"Regulación emocional","tech":"Respiración y reevaluación cognitiva","icon":"💙","metric":"intensidad percibida / 10","max":10,"test":"Elige una situación cotidiana leve. Puntúa su intensidad emocional de 0 a 10 antes de respirar suavemente y reformular durante dos minutos; registra la puntuación posterior.","note":"Anota puntuación inicial y final; no provoques angustia deliberadamente.","title":"Pausa y elección","exercise":"Describe un hecho cotidiano, la emoción y una interpretación más equilibrada.","stage":"Explorar","minutes":15},{"id":"lab08","day":8,"week":10,"skill":"agilidad","name":"Agilidad mental","tech":"Recuperación activa","icon":"⚡","metric":"respuestas / 10","max":10,"test":"Responde 10 preguntas breves sobre un tema estudiado en dos minutos, sin consultar las notas. Verifica y cuenta las respuestas correctas.","note":"Usa preguntas de dificultad comparable; registra el tema.","title":"Recupera sin mirar","exercise":"Estudia diez datos breves. Cierra el material y explícalos en tus palabras.","stage":"Explorar","minutes":15},{"id":"lab09","day":9,"week":10,"skill":"meta","name":"Metacognición","tech":"Observación del pensamiento","icon":"🔎","metric":"registros / 5","max":5,"test":"Durante cinco minutos, escribe hasta cinco pensamientos y distingue hecho, interpretación y posible acción; cuenta los registros completos.","note":"La cifra mide el ejercicio, no la calidad global de tus pensamientos.","title":"Hecho o interpretación","exercise":"Observa pensamientos habituales y escribe qué evidencia los respalda y qué es inferencia.","stage":"Explorar","minutes":15},{"id":"lab10","day":10,"week":10,"skill":"creatividad","name":"Creatividad","tech":"Asociación divergente","icon":"💡","metric":"ideas distintas","max":null,"test":"Escoge un objeto común y anota posibles usos durante tres minutos. Cuenta categorías de ideas realmente distintas, sin duplicados.","note":"Cambia de objeto entre sesiones y mantén el mismo tiempo.","title":"Una idea, diez caminos","exercise":"Busca usos alternativos para un objeto; agrupa ideas por propósito.","stage":"Explorar","minutes":15},{"id":"lab11","day":11,"week":10,"skill":"memoria","name":"Memoria de alto rendimiento","tech":"Método de loci","icon":"🧠","metric":"palabras / 10","max":10,"test":"Después de estudiar 10 palabras durante dos minutos, recuerda sin mirar; cuenta los aciertos tras 10 minutos. Usa listas distintas de dificultad similar.","note":"Anota también cuántas recuerdas al día siguiente.","title":"Palacio con imágenes vivas","exercise":"Crea escenas exageradas y asocia cada palabra a una ruta diferente; compáralas con tu primer intento.","stage":"Afinar","minutes":15},{"id":"lab12","day":12,"week":10,"skill":"enfoque","name":"Concentración sostenida","tech":"Meditación focalizada","icon":"🎯","metric":"minutos / 10","max":10,"test":"Durante una tarea silenciosa de 10 minutos, cronometra el primer periodo continuo de atención antes de una distracción detectada. No te castigues por distraerte.","note":"Anota qué distracciones aparecieron y cómo volviste.","title":"Atención a una tarea","exercise":"Escoge una tarea breve, silencia notificaciones y aplica detectar, etiquetar y volver al objetivo.","stage":"Afinar","minutes":15},{"id":"lab13","day":13,"week":10,"skill":"visual","name":"Visualización mental","tech":"Reconstrucción de imágenes","icon":"🖼️","metric":"detalles / 10","max":10,"test":"Observa una imagen nueva con 10 detalles verificables durante 30 segundos. Ciérrala, reconstruye mentalmente y enumera los detalles. Comprueba los aciertos.","note":"Usa imágenes de complejidad similar; registra detalles incorrectos también.","title":"Reconstruye una escena","exercise":"Agrupa la imagen en regiones y reconstruye detalles en orden espacial antes de comprobar.","stage":"Afinar","minutes":15},{"id":"lab14","day":14,"week":10,"skill":"motor","name":"Control motor","tech":"Retroalimentación y práctica","icon":"✍️","metric":"aciertos / 10","max":10,"test":"En papel dibuja 10 círculos de 1 cm. En 30 segundos, marca un punto dentro de cada círculo con la mano no dominante. Cuenta puntos correctos.","note":"Mantén el mismo tamaño, tiempo y mano en cada prueba; trabaja sentado.","title":"Ritmo y precisión","exercise":"Practica trazos con retroalimentación visual, ajustando solo una variable a la vez.","stage":"Afinar","minutes":15},{"id":"lab15","day":15,"week":11,"skill":"tacto","name":"Percepción táctil","tech":"Discriminación sensorial","icon":"🤲","metric":"aciertos / 10","max":10,"test":"Una persona te entrega de uno en uno 10 objetos cotidianos seguros en orden aleatorio. Sentado y con los ojos cerrados, identifica cada objeto por tacto; cuenta los aciertos.","note":"Usa los mismos tipos de objetos, cambia el orden y evita objetos calientes, afilados o frágiles.","title":"Distingue sin anticipar","exercise":"Pide a otra persona que cambie el orden de los objetos; describe peso, forma y textura antes de decir el nombre.","stage":"Afinar","minutes":15},{"id":"lab16","day":16,"week":11,"skill":"cuerpo","name":"Percepción corporal","tech":"Interocepción","icon":"🌿","metric":"claridad percibida / 10","max":10,"test":"Sentado, observa durante dos minutos respiración, postura y sensaciones corporales. Puntúa tu claridad percibida del 0 al 10; no es una medición médica.","note":"Registra sensaciones sin atribuirles un diagnóstico ni forzar la respiración.","title":"Señales y contexto","exercise":"Relaciona una sensación corporal con postura o actividad reciente, sin asumir su causa.","stage":"Afinar","minutes":15},{"id":"lab17","day":17,"week":11,"skill":"emocion","name":"Regulación emocional","tech":"Respiración y reevaluación cognitiva","icon":"💙","metric":"intensidad percibida / 10","max":10,"test":"Elige una situación cotidiana leve. Puntúa su intensidad emocional de 0 a 10 antes de respirar suavemente y reformular durante dos minutos; registra la puntuación posterior.","note":"Anota puntuación inicial y final; no provoques angustia deliberadamente.","title":"Reformula con opciones","exercise":"Escribe tres interpretaciones plausibles de una situación leve y elige una respuesta constructiva.","stage":"Afinar","minutes":15},{"id":"lab18","day":18,"week":11,"skill":"agilidad","name":"Agilidad mental","tech":"Recuperación activa","icon":"⚡","metric":"respuestas / 10","max":10,"test":"Responde 10 preguntas breves sobre un tema estudiado en dos minutos, sin consultar las notas. Verifica y cuenta las respuestas correctas.","note":"Usa preguntas de dificultad comparable; registra el tema.","title":"Recuerdo espaciado","exercise":"Recupera información de ayer y de hace varios días antes de revisar las notas.","stage":"Afinar","minutes":15},{"id":"lab19","day":19,"week":11,"skill":"meta","name":"Metacognición","tech":"Observación del pensamiento","icon":"🔎","metric":"registros / 5","max":5,"test":"Durante cinco minutos, escribe hasta cinco pensamientos y distingue hecho, interpretación y posible acción; cuenta los registros completos.","note":"La cifra mide el ejercicio, no la calidad global de tus pensamientos.","title":"Detecta tu supuesto","exercise":"Elige una creencia cotidiana y formula una pregunta que podría demostrar que estás equivocado.","stage":"Afinar","minutes":15},{"id":"lab20","day":20,"week":11,"skill":"creatividad","name":"Creatividad","tech":"Asociación divergente","icon":"💡","metric":"ideas distintas","max":null,"test":"Escoge un objeto común y anota posibles usos durante tres minutos. Cuenta categorías de ideas realmente distintas, sin duplicados.","note":"Cambia de objeto entre sesiones y mantén el mismo tiempo.","title":"Conexiones inesperadas","exercise":"Combina dos conceptos de áreas distintas; genera usos nuevos y evalúa cuáles son viables.","stage":"Afinar","minutes":15},{"id":"lab21","day":21,"week":11,"skill":"memoria","name":"Memoria de alto rendimiento","tech":"Método de loci","icon":"🧠","metric":"palabras / 10","max":10,"test":"Después de estudiar 10 palabras durante dos minutos, recuerda sin mirar; cuenta los aciertos tras 10 minutos. Usa listas distintas de dificultad similar.","note":"Anota también cuántas recuerdas al día siguiente.","title":"Memoria para una meta real","exercise":"Usa loci para aprender vocabulario, una presentación o conceptos de estudio. Comprueba el recuerdo sin apoyo.","stage":"Transferir","minutes":15},{"id":"lab22","day":22,"week":12,"skill":"enfoque","name":"Concentración sostenida","tech":"Meditación focalizada","icon":"🎯","metric":"minutos / 10","max":10,"test":"Durante una tarea silenciosa de 10 minutos, cronometra el primer periodo continuo de atención antes de una distracción detectada. No te castigues por distraerte.","note":"Anota qué distracciones aparecieron y cómo volviste.","title":"Enfoque en la vida real","exercise":"Aplica tu protocolo a una tarea que has pospuesto. Separa la prueba estándar de la práctica real.","stage":"Transferir","minutes":15},{"id":"lab23","day":23,"week":12,"skill":"visual","name":"Visualización mental","tech":"Reconstrucción de imágenes","icon":"🖼️","metric":"detalles / 10","max":10,"test":"Observa una imagen nueva con 10 detalles verificables durante 30 segundos. Ciérrala, reconstruye mentalmente y enumera los detalles. Comprueba los aciertos.","note":"Usa imágenes de complejidad similar; registra detalles incorrectos también.","title":"Visualiza y verifica","exercise":"Reconstruye mentalmente una ruta, diagrama o diseño y contrástalo con la fuente; distingue recuerdo de imaginación.","stage":"Transferir","minutes":15},{"id":"lab24","day":24,"week":12,"skill":"motor","name":"Control motor","tech":"Retroalimentación y práctica","icon":"✍️","metric":"aciertos / 10","max":10,"test":"En papel dibuja 10 círculos de 1 cm. En 30 segundos, marca un punto dentro de cada círculo con la mano no dominante. Cuenta puntos correctos.","note":"Mantén el mismo tamaño, tiempo y mano en cada prueba; trabaja sentado.","title":"Transfiere precisión","exercise":"Usa la retroalimentación para mejorar una tarea escrita o manual segura, sin tensión ni competencia.","stage":"Transferir","minutes":15},{"id":"lab25","day":25,"week":12,"skill":"tacto","name":"Percepción táctil","tech":"Discriminación sensorial","icon":"🤲","metric":"aciertos / 10","max":10,"test":"Una persona te entrega de uno en uno 10 objetos cotidianos seguros en orden aleatorio. Sentado y con los ojos cerrados, identifica cada objeto por tacto; cuenta los aciertos.","note":"Usa los mismos tipos de objetos, cambia el orden y evita objetos calientes, afilados o frágiles.","title":"Percepción sin visión","exercise":"Describe un objeto desconocido a otra persona usando el tacto, sin pretender detectar información inaccesible.","stage":"Transferir","minutes":15},{"id":"lab26","day":26,"week":12,"skill":"cuerpo","name":"Percepción corporal","tech":"Interocepción","icon":"🌿","metric":"claridad percibida / 10","max":10,"test":"Sentado, observa durante dos minutos respiración, postura y sensaciones corporales. Puntúa tu claridad percibida del 0 al 10; no es una medición médica.","note":"Registra sensaciones sin atribuirles un diagnóstico ni forzar la respiración.","title":"Interocepción en contexto","exercise":"Antes de una tarea, identifica señales corporales y decide una acción práctica: ajustar postura, descansar o continuar.","stage":"Transferir","minutes":15},{"id":"lab27","day":27,"week":12,"skill":"emocion","name":"Regulación emocional","tech":"Respiración y reevaluación cognitiva","icon":"💙","metric":"intensidad percibida / 10","max":10,"test":"Elige una situación cotidiana leve. Puntúa su intensidad emocional de 0 a 10 antes de respirar suavemente y reformular durante dos minutos; registra la puntuación posterior.","note":"Anota puntuación inicial y final; no provoques angustia deliberadamente.","title":"Responde con intención","exercise":"Ensaya una conversación cotidiana: pausa, identifica la emoción, reformula y elige una respuesta respetuosa.","stage":"Transferir","minutes":15},{"id":"lab28","day":28,"week":12,"skill":"agilidad","name":"Agilidad mental","tech":"Recuperación activa","icon":"⚡","metric":"respuestas / 10","max":10,"test":"Responde 10 preguntas breves sobre un tema estudiado en dos minutos, sin consultar las notas. Verifica y cuenta las respuestas correctas.","note":"Usa preguntas de dificultad comparable; registra el tema.","title":"Enseña para aprender","exercise":"Explica un tema a alguien o graba un audio; identifica lagunas y formula preguntas de recuperación.","stage":"Transferir","minutes":15},{"id":"lab29","day":29,"week":12,"skill":"meta","name":"Metacognición","tech":"Observación del pensamiento","icon":"🔎","metric":"registros / 5","max":5,"test":"Durante cinco minutos, escribe hasta cinco pensamientos y distingue hecho, interpretación y posible acción; cuenta los registros completos.","note":"La cifra mide el ejercicio, no la calidad global de tus pensamientos.","title":"Audita tu proceso mental","exercise":"Revisa una decisión reciente: datos, supuestos, alternativas y nueva evidencia que cambiaría tu decisión.","stage":"Transferir","minutes":15},{"id":"lab30","day":30,"week":12,"skill":"creatividad","name":"Creatividad","tech":"Asociación divergente","icon":"💡","metric":"ideas distintas","max":null,"test":"Escoge un objeto común y anota posibles usos durante tres minutos. Cuenta categorías de ideas realmente distintas, sin duplicados.","note":"Cambia de objeto entre sesiones y mantén el mismo tiempo.","title":"Crea tu siguiente proyecto","exercise":"Genera alternativas para una meta personal. Elige una por impacto y viabilidad; escribe el primer paso y fecha.","stage":"Transferir","minutes":15}];
+  var BOOKS = [{"id":"b01","title":"Atomic Habits","author":"James Clear","es":"Hábitos atómicos","cat":"Hábitos","ideas":["Diseña señales, entorno y pequeñas acciones para facilitar la repetición.","Construye hábitos coherentes con la identidad que quieres desarrollar."],"action":"Elige una acción de dos minutos y vincúlala a una rutina existente."},{"id":"b02","title":"The Power of Habit","author":"Charles Duhigg","es":"El poder de los hábitos","cat":"Hábitos","ideas":["Identifica la señal, rutina y recompensa que sostienen una conducta.","Experimenta con rutinas alternativas que respondan a la misma necesidad."],"action":"Registra una señal y prueba una rutina alternativa durante siete días."},{"id":"b03","title":"Essentialism","author":"Greg McKeown","es":"Esencialismo","cat":"Hábitos","ideas":["Prioriza unas pocas contribuciones de gran valor.","Establece límites y elimina compromisos que compiten con lo esencial."],"action":"Elimina o delega una tarea de bajo impacto de tu agenda."},{"id":"b04","title":"The 7 Habits of Highly Effective People","author":"Stephen R. Covey","es":"Los 7 hábitos de la gente altamente efectiva","cat":"Hábitos","ideas":["Actúa desde tus principios y objetivos, en lugar de reaccionar a todo.","Cultiva acuerdos beneficiosos y busca comprender antes de exigir comprensión."],"action":"Define una prioridad semanal vinculada con un principio personal."},{"id":"b05","title":"Deep Work","author":"Cal Newport","es":"Trabajo profundo","cat":"Aprendizaje","ideas":["Reserva periodos sin interrupciones para trabajo cognitivamente exigente.","Entrena el foco y reduce deliberadamente las actividades superficiales."],"action":"Agenda 25 minutos sin notificaciones para una meta importante."},{"id":"b06","title":"Make It Stick","author":"Peter C. Brown, Henry L. Roediger III y Mark A. McDaniel","es":"Apréndetelo","cat":"Aprendizaje","ideas":["Recuperar información sin mirar ayuda más que releer pasivamente.","Espaciar e intercalar la práctica favorece la retención y la transferencia."],"action":"Prepara cinco preguntas y recupéralas hoy y dentro de dos días."},{"id":"b07","title":"A Mind for Numbers","author":"Barbara Oakley","es":"Abre tu mente a los números","cat":"Aprendizaje","ideas":["Alterna el esfuerzo concentrado con pausas que faciliten nuevas asociaciones.","Divide problemas complejos en patrones manejables y practica su recuperación."],"action":"Resuelve un problema y explica sus pasos sin revisar la solución."},{"id":"b08","title":"Moonwalking with Einstein","author":"Joshua Foer","es":"Los desafíos de la memoria","cat":"Aprendizaje","ideas":["Las estrategias asociativas y espaciales pueden mejorar el recuerdo.","La práctica deliberada revela que memorizar es una habilidad entrenable."],"action":"Crea un palacio de memoria con cinco lugares y cinco datos."},{"id":"b09","title":"Peak","author":"Anders Ericsson y Robert Pool","es":"Número uno","cat":"Aprendizaje","ideas":["Mejora con práctica dirigida a debilidades concretas y retroalimentación.","Construye representaciones mentales útiles mediante ejercicios progresivos."],"action":"Escoge una subhabilidad y repítela con una corrección medible."},{"id":"b10","title":"Mindset","author":"Carol S. Dweck","es":"Mindset: la actitud del éxito","cat":"Mentalidad","ideas":["Considera las capacidades como susceptibles de desarrollo, no como etiquetas fijas.","Valora estrategias, ayuda y aprendizaje a partir de errores, no solo esfuerzo."],"action":"Reescribe una frase de incapacidad como una estrategia practicable."},{"id":"b11","title":"The Happiness Trap","author":"Russ Harris","es":"La trampa de la felicidad","cat":"Mentalidad","ideas":["Aprende a observar pensamientos y emociones sin quedar atrapado en ellos.","Orienta las acciones hacia valores personales aunque haya incomodidad."],"action":"Nombra un valor y realiza hoy una acción pequeña coherente con él."},{"id":"b12","title":"Emotional Intelligence","author":"Daniel Goleman","es":"Inteligencia emocional","cat":"Mentalidad","ideas":["Reconocer las emociones ayuda a elegir una respuesta más consciente.","La empatía y la comunicación mejoran las relaciones y la cooperación."],"action":"Antes de una respuesta difícil, identifica emoción, necesidad y decisión."},{"id":"b13","title":"Man’s Search for Meaning","author":"Viktor E. Frankl","es":"El hombre en busca de sentido","cat":"Mentalidad","ideas":["El sentido puede orientar las decisiones incluso ante circunstancias difíciles.","La responsabilidad personal incluye elegir respuestas cuando hay margen de acción."],"action":"Escribe una decisión que puedas tomar hoy a favor de tu propósito."},{"id":"b14","title":"Thinking, Fast and Slow","author":"Daniel Kahneman","es":"Pensar rápido, pensar despacio","cat":"Pensamiento","ideas":["Distingue respuestas intuitivas rápidas de razonamientos deliberados.","Identifica sesgos como el anclaje y la confianza excesiva al decidir."],"action":"Antes de una decisión importante, escribe evidencia a favor y en contra."},{"id":"b15","title":"Think Again","author":"Adam Grant","es":"Piénsalo otra vez","cat":"Pensamiento","ideas":["Trata las opiniones como hipótesis que pueden revisarse.","Busca información que cuestione tus conclusiones y conversaciones constructivas."],"action":"Define qué evidencia te haría cambiar una opinión."},{"id":"b16","title":"The Scout Mindset","author":"Julia Galef","es":"La mentalidad del explorador","cat":"Pensamiento","ideas":["Prioriza comprender la realidad frente a defender una posición.","Aprende a expresar incertidumbre y actualizar creencias."],"action":"Asigna una confianza del 0 al 100 a una hipótesis y explica qué falta."},{"id":"b17","title":"Range","author":"David Epstein","es":"Amplitud","cat":"Pensamiento","ideas":["Explorar diversos campos ayuda a descubrir problemas y enfoques nuevos.","La transferencia entre dominios puede aportar soluciones flexibles."],"action":"Aplica una técnica de una disciplina a una tarea de otra."},{"id":"b18","title":"Creative Confidence","author":"Tom Kelley y David Kelley","es":"Confianza creativa","cat":"Creatividad","ideas":["La creatividad se desarrolla experimentando y haciendo prototipos.","Comprender necesidades reales permite diseñar soluciones más útiles."],"action":"Entrevista a una persona y prueba una solución en papel."},{"id":"b19","title":"How to Win Friends and Influence People","author":"Dale Carnegie","es":"Cómo ganar amigos e influir sobre las personas","cat":"Relaciones","ideas":["Escucha genuinamente y considera la perspectiva de la otra persona.","Reconoce aportes y evita humillar cuando estés en desacuerdo."],"action":"Haz dos preguntas abiertas y resume lo que entendiste."},{"id":"b20","title":"The Psychology of Money","author":"Morgan Housel","es":"La psicología del dinero","cat":"Finanzas","ideas":["Las conductas y la gestión de expectativas influyen en las decisiones financieras.","La paciencia, el margen de seguridad y saber cuándo es suficiente protegen del exceso de confianza."],"action":"Define un objetivo de ahorro y una regla que reduzca decisiones impulsivas."}];
   var WEEKS = [
     { num:1, icon:"🧠", title:"Descubre tu cerebro", tag:"Archetype of the Self y las bases del sistema",
       sessions:[
@@ -1096,9 +1131,16 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
       ] }
   ];
 
+  [
+    [9,"🧠","Activa tu precisión","7 prácticas · memoria, foco, imágenes, coordinación y sentidos"],
+    [10,"🔍","Entrena tu inteligencia","7 prácticas · recuperación, pensamiento, creatividad y afinación"],
+    [11,"🎯","Refina tus capacidades","7 prácticas · percepción, regulación, reflexión y transferencia"],
+    [12,"✨","Transfiere a tu vida","9 prácticas · aplicación real y dos ejercicios finales de cierre"]
+  ].forEach(function(w){WEEKS.push({num:w[0],icon:w[1],title:w[2],tag:w[3],lab:true,sessions:LAB.filter(function(s){return s.week===w[0];}).map(function(s){s.subtitle=s.name+' · '+s.tech;return s;})});});
   var PARTS = [
     { num:1, title:"Parte 1", subtitle:"Semanas 1–4", weeks:[1,2,3,4] },
-    { num:2, title:"Parte 2", subtitle:"Semanas 5–8", weeks:[5,6,7,8] }
+    { num:2, title:"Parte 2", subtitle:"Semanas 5–8", weeks:[5,6,7,8] },
+    { num:3, title:"Mes 3", subtitle:"Semanas 9–12", weeks:[9,10,11,12] }
   ];
 
   var TOOLS = [
@@ -1178,6 +1220,9 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
     { id:"week1_done", icon:"🧠", label:"Semana 1 completa", check:function(st){ return st.completedWeeks.indexOf(1)!==-1; } },
     { id:"part1_done", icon:"🚀", label:"Parte 1 completa", check:function(st){ return partDone(PARTS[0]); } },
     { id:"part2_done", icon:"🛸", label:"Parte 2 completa", check:function(st){ return partDone(PARTS[1]); } },
+    { id:"lab_done", icon:"🧠", label:"Laboratorio completo", check:function(){return labCount()===30;} },
+    { id:"first_book", icon:"📚", label:"Primer libro leído", check:function(){return BOOKS.some(function(b){return readingStatus(b)==="read";});} },
+    { id:"library_done", icon:"🌟", label:"20 lecturas", check:function(){return BOOKS.every(function(b){return readingStatus(b)==="read";});} },
     { id:"habit_streak_30", icon:"💎", label:"Un mes de disciplina", check:function(){ return computeHabitStreak()>=30; } },
     { id:"comeback", icon:"🔁", label:"Volví y seguí", check:function(st){ return (st.comebacks||0)>=1; } },
     { id:"skill_apply", icon:"🌿", label:"Primera habilidad aplicada", check:function(st){ return maxSkillLevel(st)>=3; } },
@@ -1227,6 +1272,7 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
       ],
       activeCategory:"memoria",
       seenHints:{},
+      smartLab:{}, smartBooks:{},
       badges:[],
       skills:{}, comebacks:0, lastWelcomeFor:"", mission:""
     };
@@ -1239,7 +1285,7 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
     ["completedWeeks","sessions","habits","todos","captures","badges"].forEach(function(k){
       if(!Array.isArray(st[k])) st[k] = d[k];
     });
-    ["toolChecks","weeklySessions","seenHints","skills"].forEach(function(k){
+    ["toolChecks","weeklySessions","seenHints","skills","smartLab","smartBooks"].forEach(function(k){
       if(!st[k] || typeof st[k]!=="object" || Array.isArray(st[k])) st[k] = d[k];
     });
     st.habits = st.habits.filter(function(h){ return h && typeof h==="object"; });
@@ -1359,7 +1405,7 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
   /* =====================================================
      TABS
   ===================================================== */
-  var tabs = ["mapa","enfoque","hacer","capturar","perfil"];
+  var tabs = ["mapa","enfoque","hacer","capturar","biblioteca","perfil"];
   function switchTab(name){
     tabs.forEach(function(t){ document.getElementById("view-"+t).classList.toggle("active", t===name); });
     document.querySelectorAll(".navbtn").forEach(function(b){ b.classList.toggle("active", b.getAttribute("data-tab")===name); });
@@ -1369,7 +1415,8 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
     if(name==="hacer") renderHacer();
     if(name==="capturar") renderCapturar();
     if(name==="perfil") renderProfile();
-    window.scrollTo({top:0, behavior:"smooth"});
+    if(name==="biblioteca") renderLibrary();
+    window.scrollTo({top:0, behavior:"instant"});
   }
   document.querySelectorAll(".navbtn").forEach(function(b){
     b.addEventListener("click", function(){ switchTab(b.getAttribute("data-tab")); });
@@ -1525,7 +1572,7 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
         '<div class="ob-kicker">Proyecto Smart · Misión 001</div>'+
         '<div class="ob-title">Tu mente está atrapada en el <span class="ob-noise" data-t="ruido">ruido</span></div>'+
         '<div class="ob-sub">Notificaciones, prisa, mil pestañas abiertas. Debajo de todo eso hay una mente brillante esperando. Tu misión: rescatarla — con ciencia.</div>'+
-        '<div class="ob-promise"><span>8 semanas</span><span>4 sesiones por semana</span><span>A tu ritmo</span></div>'+
+        '<div class="ob-promise"><span>12 semanas</span><span>30 prácticas cognitivas</span><span>A tu ritmo</span></div>'+
         '<button class="btn btn-primary btn-block" id="obNext">Aceptar la misión →</button>';
       document.getElementById("obNext").addEventListener("click", function(){
         noise.clarify();
@@ -1694,7 +1741,7 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
     document.getElementById("greetName").textContent = state.nickname ? greet+", "+state.nickname : "Proyecto Smart";
     var cw = currentAvailableWeek();
     var part = partForWeek(cw);
-    document.getElementById("greetSub").textContent = "Parte "+(part?part.num:1)+" · Semana "+cw;
+    document.getElementById("greetSub").textContent = WEEKS.every(function(w){return weekStatus(w.num)==="done";}) ? "Ruta completa · 12 semanas" : "Mes "+(part?part.num:1)+" · Semana "+cw;
   }
 
   /* =====================================================
@@ -1716,7 +1763,7 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
   /* =====================================================
      RENDER: MAPA
   ===================================================== */
-  var activePart = 1;
+  var activePart = (partForWeek(currentAvailableWeek()) || PARTS[0]).num;
   document.getElementById("mapaSegment").querySelectorAll("button").forEach(function(b){
     b.addEventListener("click", function(){
       activePart = parseInt(b.getAttribute("data-part"),10);
@@ -1748,22 +1795,23 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
       var ws = preview ? (w.num===1?"available":"locked") : weekStatus(w.num);
       var isCurrent = nx && nx.week && nx.week.num===w.num;
       var cells = "";
-      for(var j=0;j<4;j++){
+      for(var j=0;j<w.sessions.length;j++){
         var s = w.sessions[j];
         var cls = "route-cell";
         if(!preview && s && sessionStatus(s)==="done") cls += " done";
         else if(isCurrent && nx.session && s && nx.session.id===s.id) cls += " today";
-        else if(!s || !s.file) cls += " soon";
-        else if(ws!=="locked") cls += " ready";
+        else if(!s || (!s.file && !w.lab)) cls += " soon";
+        else if(ws!=="locked" && (!w.lab || sessionStatus(s)!=="locked")) cls += " ready";
         cells += '<div class="'+cls+'" title="'+(s?escapeHtml(s.title):"Próximamente")+'"></div>';
       }
       var end = ws==="done" ? "✅" : (w.num===missionWeek ? "⭐" : "");
-      return '<div class="route-row'+(ws==="locked"?" locked":"")+(isCurrent?" current":"")+'" data-week="'+w.num+'" data-status="'+ws+'">'+
+      return '<div class="route-row'+(ws==="locked"?" locked":"")+(isCurrent?" current":"")+'" data-week="'+w.num+'" data-status="'+ws+'" style="--cells:'+w.sessions.length+'">'+
         '<div class="route-wk">Sem '+w.num+'</div>'+cells+'<div class="route-end">'+end+'</div></div>';
     }).join("");
     var doneCount = 0;
     if(!preview) WEEKS.forEach(function(w){ w.sessions.forEach(function(s){ if(sessionStatus(s)==="done") doneCount++; }); });
-    return '<div class="route-head"><b>Tu ruta · 32 sesiones</b><span>'+(preview? "⭐ = tu arma secreta" : doneCount+"/32 encendidas")+'</span></div>'+
+    var total=WEEKS.reduce(function(n,w){return n+w.sessions.length;},0);
+    return '<div class="route-head"><b>Tu ruta · '+total+' prácticas y sesiones</b><span>'+(preview? "⭐ = tu arma secreta" : doneCount+"/"+total+" con registro")+'</span></div>'+
       '<div class="route-grid">'+rows+'</div>'+
       '<div class="route-legend"><span><i class="today"></i>Hoy</span><span><i class="done"></i>Hecha</span><span><i></i>Lista</span><span><i class="soon"></i>En construcción</span></div>';
   }
@@ -1775,17 +1823,17 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
     var nx = nextStep();
     var today = "";
     if(nx && nx.session){
-      var ready = !!nx.session.file;
+      var ready = !!nx.session.file || !!nx.week.lab;
       today =
-        '<div class="mh-kicker">Hoy · Semana '+nx.week.num+' · Sesión '+(nx.idx+1)+' de 4</div>'+
+        '<div class="mh-kicker">Siguiente · Semana '+nx.week.num+' · '+(nx.week.lab?'Práctica ':'Sesión ')+(nx.idx+1)+' de '+nx.week.sessions.length+'</div>'+ 
         '<div class="mh-title">'+nx.session.title+'</div>'+
         '<div class="mh-sub">'+nx.session.subtitle+'</div>'+
         (ready
-          ? '<button class="btn btn-primary btn-block mh-go" id="mhGo" data-file="'+nx.session.file+'">Empezar sesión →</button>'
+          ? '<button class="btn btn-primary btn-block mh-go" id="mhGo" data-file="'+(nx.session.file||'')+'" data-lab="'+(nx.week.lab?nx.session.id:'')+'">'+(nx.week.lab?'Empezar práctica':'Empezar sesión')+' →</button>'
           : '<button class="btn btn-outline btn-block" id="mhWeek" data-week="'+nx.week.num+'">En construcción · ver la semana</button>');
     } else if(nx && nx.allDone){
       today =
-        '<div class="mh-kicker">Semana '+nx.week.num+' · 4/4 sesiones</div>'+
+        '<div class="mh-kicker">Semana '+nx.week.num+' · '+nx.week.sessions.length+'/'+nx.week.sessions.length+' sesiones</div>'+ 
         '<div class="mh-title">¡Semana conquistada! 🎉</div>'+
         '<div class="mh-sub">Ciérrala para desbloquear la siguiente.</div>'+
         '<button class="btn btn-primary btn-block mh-go" id="mhWeek" data-week="'+nx.week.num+'">Cerrar semana '+nx.week.num+' →</button>';
@@ -1807,10 +1855,10 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
           '<button class="mh-change" id="mhChange">'+(m?'Cambiar':'Elegir')+'</button>'+
         '</div>'+
         '<div class="mh-today">'+today+'</div>'+
-        routeGridHtml(false, m?m.week:0)+
+        '<details class="mission-route"><summary>Ver ruta de sesiones <span>▾</span></summary>'+routeGridHtml(false, m?m.week:0)+'</details>'+
       '</div>';
     var go = document.getElementById("mhGo");
-    if(go) go.addEventListener("click", function(){ window.location.href = go.getAttribute("data-file"); });
+    if(go) go.addEventListener("click", function(){ var id=go.getAttribute("data-lab"); if(id)openLab(id);else window.location.href = go.getAttribute("data-file"); });
     var wk = document.getElementById("mhWeek");
     if(wk) wk.addEventListener("click", function(){ openWeekSheet(parseInt(wk.getAttribute("data-week"),10)); });
     document.getElementById("mhChange").addEventListener("click", openMissionSheet);
@@ -1956,9 +2004,11 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
   function renderMap(){
     renderMissionHero();
     renderRitual();
-    var done = state.completedWeeks.length;
-    document.getElementById("mapProgressFill").style.width = (done/8*100)+"%";
-    document.getElementById("mapProgressLabel").textContent = done+"/8 semanas";
+    var done = WEEKS.filter(function(w){return state.completedWeeks.indexOf(w.num)!==-1;}).length;
+    document.getElementById("mapProgressFill").style.width = (done/WEEKS.length*100)+"%";
+    document.getElementById("mapProgressLabel").textContent = done+"/"+WEEKS.length+" semanas";
+    document.querySelectorAll("#mapaSegment button").forEach(function(b){b.classList.toggle("active",Number(b.dataset.part)===activePart);b.setAttribute("aria-pressed",String(Number(b.dataset.part)===activePart));});
+    renderLabPanel();
 
     var part = PARTS[activePart-1];
     var html = WEEKS.filter(function(w){ return part.weeks.indexOf(w.num)!==-1; }).map(function(w, i){
@@ -1988,6 +2038,7 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
 
   var activeWeekInSheet = null;
   function sessionStatus(s){
+    if(s.day) return labStatus(s);
     var rec = state.weeklySessions && state.weeklySessions[s.id];
     if(rec && rec.completed) return "done";
     if(s.file) return "available";
@@ -2008,8 +2059,8 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
     } else {
       area.innerHTML = w.sessions.map(function(s,i){
         var status = sessionStatus(s);
-        var pill = status==="done" ? "Hecha" : status==="available" ? "Disponible" : "Próximamente";
-        return '<button class="session-row" data-status="'+status+'" data-file="'+(s.file||"")+'">'+
+        var pill = status==="done" ? "Hecha" : status==="available" ? "Disponible" : status==="locked" ? "Bloqueada" : "Próximamente";
+        return '<button class="session-row" data-status="'+status+'" data-file="'+(s.file||"")+'" data-lab="'+(w.lab?s.id:'')+'" '+(status==='locked'?'disabled':'')+'> '+
           '<div class="session-num">'+(status==="done"?"✓":(i+1))+'</div>'+
           '<div class="session-body">'+
             '<div class="session-title">'+s.title+'</div>'+
@@ -2021,7 +2072,9 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
       area.querySelectorAll(".session-row").forEach(function(row){
         row.addEventListener("click", function(){
           var file = row.getAttribute("data-file");
-          if(file){ window.location.href = file; }
+          var id=row.getAttribute("data-lab");
+          if(id){openLab(id);}
+          else if(file){ window.location.href = file; }
           else { showToast("Esta sesión todavía no está lista", "🚧"); }
         });
       });
@@ -2029,7 +2082,10 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
 
     var completeBtn = document.getElementById("btnCompleteWeek");
     var isDone = state.completedWeeks.indexOf(num) !== -1;
-    if(w.pending && !isDone){
+    if(w.lab){
+      completeBtn.textContent = isDone ? "Bloque completado ✓" : "Completa todas las prácticas para avanzar";
+      completeBtn.disabled = true;
+    } else if(w.pending && !isDone){
       completeBtn.textContent = "Disponible cuando esté lista la semana";
       completeBtn.disabled = true;
     } else {
@@ -2040,14 +2096,14 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
   }
 
   document.getElementById("btnCompleteWeek").addEventListener("click", function(){
-    if(activeWeekInSheet==null) return;
+    if(activeWeekInSheet==null || activeWeekInSheet>=9) return;
     if(state.completedWeeks.indexOf(activeWeekInSheet)===-1){
       state.completedWeeks.push(activeWeekInSheet);
       saveState();
       var justWeek = activeWeekInSheet;
       var part = partForWeek(justWeek);
       closeSheet();
-      renderMap();
+      renderTopbar(); renderMap();
       if(part && partDone(part)){
         showToast("¡"+part.title+" completada!", "🏆");
       } else {
@@ -2995,11 +3051,12 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
      RENDER: PERFIL
   ===================================================== */
   function renderProfile(){
-    document.getElementById("profileWeeks").textContent = state.completedWeeks.length + "/8";
-    document.getElementById("profileParts").textContent = PARTS.filter(partDone).length + "/2";
+    document.getElementById("profileWeeks").textContent = WEEKS.filter(function(w){return state.completedWeeks.indexOf(w.num)!==-1;}).length + "/"+WEEKS.length;
+    document.getElementById("profileParts").textContent = PARTS.filter(partDone).length + "/"+PARTS.length;
     document.getElementById("profileHabits").textContent = state.habits.length;
     document.getElementById("profileStreak").textContent = computeStreak();
     document.getElementById("profileHabitStreak").textContent = computeHabitStreak();
+    document.getElementById("profileLabStats").textContent = labCount()+"/30 prácticas · "+BOOKS.filter(function(b){return readingStatus(b)==="read";}).length+"/20 libros leídos";
     renderSkills();
     renderProgress();
     renderBadges();
@@ -3007,7 +3064,7 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
 
     var manualBody = document.getElementById("manualBody");
     var manualActions = document.getElementById("manualActions");
-    if(state.sessions.length < 3 && maxSkillLevel(state)===0){
+    if(state.sessions.length < 3 && maxSkillLevel(state)===0 && labCount()===0){
       manualBody.innerHTML = "Registra al menos 3 sesiones (llevas "+state.sessions.length+") o evalúa una habilidad para que tu manual empiece a tomar forma.";
       manualActions.innerHTML = "";
     } else {
@@ -3184,7 +3241,9 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
     lines.push("MANUAL DEL OPERADOR — "+name);
     lines.push("Sesiones registradas: "+s.length+" (Enfoque: "+s.filter(function(x){return x.kind==="focus";}).length+", herramientas: "+toolSessions.length+")");
     lines.push("Semanas completadas: "+weeksDone);
-    lines.push("Partes completadas: "+partsDone+"/2");
+    lines.push("Partes completadas: "+partsDone+"/"+PARTS.length);
+    lines.push("Laboratorio cognitivo: "+labCount()+"/30 prácticas · "+BOOKS.filter(function(b){return readingStatus(b)==="read";}).length+"/20 libros leídos");
+    if(labCount()){lines.push("\nEVIDENCIAS DEL LABORATORIO");LAB.filter(labDone).forEach(function(l){var r=state.smartLab[l.id];lines.push("• "+l.name+" — "+l.title+": "+r.score+" ("+l.metric+"). "+r.evidence);});}
     if(avgLatency!=null) lines.push("Latencia de inicio promedio: "+avgLatency+" seg");
     if(avgRecovery!=null) lines.push("Tiempo de recuperación promedio: "+avgRecovery+" seg");
     lines.push("Usó una herramienta sin ayuda en "+toolUses+" de "+toolSessions.length+" sesiones de herramienta");
@@ -3301,8 +3360,93 @@ button:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
   /* =====================================================
      INICIO
   ===================================================== */
+  /* Mes 3: registros locales y biblioteca; no requiere servidor. */
+  function labDone(s){ var r=state.smartLab && state.smartLab[s.id]; return !!(r && r.completed===true && Number.isFinite(r.score)); }
+  function labStatus(s){
+    if(labDone(s)) return 'done';
+    if(weekStatus(s.week)==='locked' || LAB.some(function(x){return x.day<s.day && !labDone(x);})) return 'locked';
+    return 'available';
+  }
+  function labCount(){return LAB.filter(labDone).length;}
+  function readingStatus(b){var r=state.smartBooks && state.smartBooks[b.id];return r && ['reading','read'].indexOf(r.status)!==-1 ? r.status : 'unread';}
+  function renderLabPanel(){
+    var host=document.getElementById('labPanel'); if(!host) return;
+    host.hidden=activePart!==3; if(host.hidden) return;
+    var count=labCount();
+    var first=LAB.find(function(x){return !labDone(x);});
+    var skillsHtml=LAB.slice(0,10).map(function(s){
+      var rows=LAB.filter(function(x){return x.skill===s.skill;});
+      var recorded=rows.filter(labDone);
+      var readings=rows.map(function(x,i){return '<div><small>'+['Base','Práctica','Transferencia'][i]+'</small><b>'+(labDone(x)?escapeHtml(String(state.smartLab[x.id].score)):'—')+'</b></div>';}).join('');
+      return '<details class="lab-skill"><summary><span class="lab-icon">'+s.icon+'</span><span><b>'+s.name+'</b><small>'+s.tech+'</small></span><span class="lab-step-count">'+recorded.length+'/3</span></summary><div class="lab-skill-inner"><div class="lab-scale">'+readings+'</div><small>'+s.metric+' · '+(s.skill==='cuerpo'||s.skill==='emocion'?'Autorreporte, no prueba clínica.':'Compara solo condiciones equivalentes.')+'</small><p>'+s.test+'</p></div></details>';
+    }).join('');
+    host.innerHTML='<section class="lab-hero"><div class="lab-eyebrow">MES 3 · LABORATORIO COGNITIVO</div><h2>Entrena tu mente.</h2><p>10 capacidades · 30 prácticas · evidencia real. Primero explora, después afina y finalmente transfiere lo aprendido a tu vida.</p><div class="lab-progress"><strong>'+count+'<small>/30 prácticas</small></strong><span>'+Math.round(count/30*100)+'%</span></div><div class="progress-track"><div class="progress-fill" style="width:'+count/30*100+'%"></div></div>'+(first&&labStatus(first)==='available'?'<button class="btn btn-primary btn-block" id="labContinue">Continuar práctica '+first.day+' →</button>':first?'<p class="lab-lock">🔒 Completa las semanas anteriores para iniciar.</p>':'<p class="lab-lock">✓ Laboratorio completo. Revisa tu evidencia en el mapa.</p>')+'</section><details class="lab-overview"><summary><b>Mis 10 capacidades</b><span>Ver métricas ▾</span></summary><div class="lab-skills">'+skillsHtml+'</div></details><p class="lab-footnote">Entrenamiento educativo, no una prueba clínica ni una promesa de capacidades paranormales. Los resultados se registran, no se inventan.</p>';
+    var c=document.getElementById('labContinue'); if(c)c.addEventListener('click',function(){openLab(first.id);});
+  }
+  function openLab(id){
+    var s=LAB.find(function(x){return x.id===id;});if(!s)return;
+    if(labStatus(s)==='locked'){showToast('Completa la práctica anterior para desbloquear esta.','🔒');return;}
+    var record=state.smartLab[s.id]||{};
+    var content=document.getElementById('labSheetBody');
+    content.innerHTML='<div class="lab-eyebrow">PRÁCTICA '+s.day+' DE 30 · '+s.stage+'</div><h2 class="sheet-title">'+s.icon+' '+s.title+'</h2><p class="sheet-sub">'+s.name+' · '+s.tech+' · '+s.minutes+'–25 min aprox.</p><div class="lab-instruction"><b>1 · Practica</b><p>'+s.exercise+'</p></div><div class="lab-instruction"><b>2 · Mide</b><p>'+s.test+'</p><small>'+s.note+'</small></div><div class="lab-clock"><span id="labTime">00:00</span><button class="btn btn-ghost btn-sm" id="labClockBtn">Iniciar cronómetro</button><button class="btn btn-ghost btn-sm" id="labClockReset" aria-label="Reiniciar cronómetro">↺</button></div><form id="labForm"><div class="field"><label for="labScore">3 · Resultado ('+s.metric+')</label><input id="labScore" type="number" required min="0" '+(s.max!=null?'max="'+s.max+'" ':'')+'step="'+(s.skill==='enfoque'?'0.1':'1')+'" placeholder="Escribe tu resultado real"></div><div class="field"><label for="labEvidence">Evidencia y reflexión</label><textarea id="labEvidence" required minlength="8" maxlength="1200" placeholder="Qué hice, qué observé y qué ajustaré…"></textarea></div><button type="submit" class="btn btn-primary btn-block">'+(record.completed?'Actualizar evidencia':'Guardar y completar práctica →')+'</button><p class="lab-form-error" id="labError" role="alert"></p></form>';
+    document.getElementById('labScore').value=record.score!=null?record.score:'';
+    document.getElementById('labEvidence').value=record.evidence||'';
+    var start=null,elapsed=0,clockBtn=document.getElementById('labClockBtn'), display=document.getElementById('labTime');
+    function tick(){var seconds=Math.floor((elapsed+(start!==null?Date.now()-start:0))/1000);display.textContent=pad2(Math.floor(seconds/60))+':'+pad2(seconds%60);}
+    clockBtn.addEventListener('click',function(){
+      if(start!==null){elapsed+=Date.now()-start;start=null;clearInterval(timers.lab);timers.lab=null;clockBtn.textContent='Continuar';tick();}
+      else{start=Date.now();timers.lab=setInterval(tick,200);clockBtn.textContent='Pausar';}
+    });
+    document.getElementById('labClockReset').addEventListener('click',function(){clearInterval(timers.lab);timers.lab=null;start=null;elapsed=0;tick();clockBtn.textContent='Iniciar cronómetro';});
+    document.getElementById('labForm').addEventListener('submit',function(e){
+      e.preventDefault();var val=document.getElementById('labScore').value,score=Number(val),evidence=document.getElementById('labEvidence').value.trim();
+      if(val===''||!Number.isFinite(score)||score<0||(s.max!=null&&score>s.max)||evidence.length<8){document.getElementById('labError').textContent='Registra una medida válida y al menos 8 caracteres de evidencia.';return;}
+      refreshSmartKeys();
+      if(!state.smartLab||typeof state.smartLab!=='object'||Array.isArray(state.smartLab))state.smartLab={};
+      state.smartLab[id]={completed:true,date:todayISO(),score:score,evidence:evidence};
+      var w=WEEKS.find(function(x){return x.num===s.week;});
+      var complete=w.sessions.every(labDone);
+      if(complete&&state.completedWeeks.indexOf(w.num)===-1)state.completedWeeks.push(w.num);
+      saveState(false,['smartLab']);closeSheet();renderTopbar();renderMap();renderProfile();announceBadges(checkBadges());
+      showToast(complete?'Bloque completado. ¡Evidencia guardada!':'Práctica guardada. Sigue a tu ritmo.','✅');
+    });
+    openSheet(document.getElementById('sheetLab'));
+  }
+  var librarySearch='',libraryCategory='',libraryFilter='all';
+  var STATUS_LABEL={unread:'Pendiente',reading:'En lectura',read:'Leído'};
+  function foldText(str){return String(str).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();}
+  function renderLibrary(){
+    var count=BOOKS.filter(function(b){return readingStatus(b)==='read';}).length;
+    var reading=BOOKS.filter(function(b){return readingStatus(b)==='reading';}).length;
+    document.getElementById('libraryProgress').innerHTML='<div><strong>'+count+'<small>/20</small></strong><span>Leídos</span></div><div><strong>'+reading+'</strong><span>En lectura</span></div><div class="lib-progress-meter"><div class="progress-track"><div class="progress-fill" style="width:'+count/20*100+'%"></div></div><small>'+Math.round(count/20*100)+'% de la biblioteca</small></div>';
+    var q=foldText(librarySearch.trim());
+    var filtered=BOOKS.filter(function(b){return (!libraryCategory||b.cat===libraryCategory) && (libraryFilter==='all'||readingStatus(b)===libraryFilter) && (!q||foldText([b.title,b.es,b.author,b.cat,b.ideas.join(' '),b.action].join(' ')).includes(q));});
+    document.getElementById('libraryResults').textContent=filtered.length+' de '+BOOKS.length+' libros';
+    var colors={'Hábitos':'#a78bfa','Aprendizaje':'#60d9df','Mentalidad':'#f9a8d4','Pensamiento':'#fbd38d','Creatividad':'#a3e635','Relaciones':'#a5b4fc','Finanzas':'#6ee7b7'};
+    var host=document.getElementById('bookList');
+    host.innerHTML=filtered.length?filtered.map(function(b){var status=readingStatus(b);return '<article class="book-card" style="--book-color:'+colors[b.cat]+'"><div class="book-top"><span class="book-category">'+b.cat+'</span><span class="book-status '+status+'">'+STATUS_LABEL[status]+'</span></div><h3>'+b.title+'</h3><p class="book-es">'+b.es+'</p><p class="book-author">'+b.author+'</p><div class="book-ideas"><b>2 ideas para tu vida</b><ol><li>'+b.ideas[0]+'</li><li>'+b.ideas[1]+'</li></ol></div><button class="book-action" data-book="'+b.id+'">'+(status==='unread'?'Empezar / aplicar':status==='reading'?'Continuar lectura':'Ver mis notas')+' <span>→</span></button></article>';}).join(''):'<div class="library-empty">No encontramos libros con estos filtros. Prueba otra búsqueda.</div>';
+    host.querySelectorAll('[data-book]').forEach(function(el){el.addEventListener('click',function(){openBook(el.dataset.book);});});
+  }
+  function openBook(id){
+    var b=BOOKS.find(function(x){return x.id===id;});if(!b)return;
+    var r=state.smartBooks[b.id]||{};
+    document.getElementById('bookSheetBody').innerHTML='<div class="lab-eyebrow">'+b.cat+'</div><h2 class="sheet-title">'+b.title+'</h2><p class="sheet-sub">'+b.es+' · '+b.author+'</p><div class="lab-instruction"><b>Dos ideas para recordar</b><ol><li>'+b.ideas[0]+'</li><li>'+b.ideas[1]+'</li></ol></div><div class="lab-instruction"><b>Aplica lo leído</b><p>'+b.action+'</p></div><form id="bookForm"><div class="field"><label for="bookStatus">Estado de lectura</label><select id="bookStatus"><option value="unread">Pendiente</option><option value="reading">En lectura</option><option value="read">Leído</option></select></div><div class="field"><label for="bookNote">Mi aprendizaje y próximo paso</label><textarea id="bookNote" maxlength="2000" placeholder="¿Qué entendí? ¿Qué acción voy a tomar y cuándo?"></textarea></div><button class="btn btn-primary btn-block" type="submit">Guardar lectura</button></form>';
+    document.getElementById('bookStatus').value=readingStatus(b);document.getElementById('bookNote').value=r.note||'';
+    document.getElementById('bookForm').addEventListener('submit',function(e){
+      e.preventDefault();var status=document.getElementById('bookStatus').value,note=document.getElementById('bookNote').value.trim();refreshSmartKeys();
+      if(!state.smartBooks||typeof state.smartBooks!=='object'||Array.isArray(state.smartBooks))state.smartBooks={};
+      if(status==='unread'&&!note)delete state.smartBooks[id];else state.smartBooks[id]={status:status,note:note,date:todayISO()};
+      saveState(false,['smartBooks']);closeSheet();renderLibrary();renderProfile();announceBadges(checkBadges());showToast('Lectura guardada','📚');
+    });openSheet(document.getElementById('sheetBook'));
+  }
+  document.getElementById('librarySearch').addEventListener('input',function(e){librarySearch=e.target.value;renderLibrary();});
+  document.getElementById('libraryCategory').addEventListener('change',function(e){libraryCategory=e.target.value;renderLibrary();});
+  document.getElementById('libraryFilter').addEventListener('change',function(e){libraryFilter=e.target.value;renderLibrary();});
+
+  document.getElementById('profileLabOpen').addEventListener('click',function(){activePart=3;switchTab('mapa');document.getElementById('labPanel').scrollIntoView({behavior:'smooth',block:'start'});});
+  document.getElementById('profileBooksOpen').addEventListener('click',function(){switchTab('biblioteca');});
   function renderAll(){
-    renderTopbar(); renderMap(); renderEnfoque(); renderHacer(); renderCapturar(); renderProfile();
+    renderTopbar(); renderMap(); renderEnfoque(); renderHacer(); renderCapturar(); renderProfile(); renderLibrary();
   }
 
   if(state.onboarded){
